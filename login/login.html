@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Form</title>
+  <link rel="stylesheet" href="login.css">
+</head>
+<body>
+  <div class="form-container">
+    <h1>Login</h1>
+    <form action="loginp.php" method="POST" >
+    <label for="name">Name</label>
+    <input type="name" id="name" name="name" placeholder="Enter your name" required>
+
+      <label for="email">Email Address</label>
+      <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+      <label for="password">Password</label>
+      <input type="password" id="password" name="password" placeholder="Enter your password" required>
+      <a href="#" class="forgot-password">Forgot Password?</a>
+
+      <button type="submit" class="login-button">Log In</button>
+      <a href="registration_form.php"><button type="button" class="register-button" onclick="handleRegister()">Register</button></a>
+    </form>
+    <div class="popup-overlay" id="popup">
+      <div class="popup-content">
+        <h2>Welcome Back!</h2>
+        <p>You have successfully logged in.</p>
+        <a href="home.php"> <button class="close-button" onclick="closePopup()"> Close  </button></a>
+      </div>
+    </div>
+  </div>
+
+  
+
+  <script src="login.js"></script>
+</body>
+</html>
